@@ -1,0 +1,10 @@
+[Unit]
+Description=Watch Plasma's shell package for updates
+
+[Path]
+PathChanged=/usr/share/plasma/shells/org.kde.plasma.desktop
+PathChanged=/usr/share/plasma/shells/org.kde.plasma.desktop/contents/lockscreen
+Unit=nothing-lockscreen-guard.service
+
+[Install]
+WantedBy=default.target

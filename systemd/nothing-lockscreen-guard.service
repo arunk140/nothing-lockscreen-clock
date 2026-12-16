@@ -1,0 +1,9 @@
+[Unit]
+Description=Switch off the ArrowNS2 lock screen clock if Plasma was updated
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash @REPO_DIR@/guard.sh
+
+[Install]
+WantedBy=default.target
