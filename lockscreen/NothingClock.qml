@@ -1,4 +1,10 @@
 /*
+    SPDX-FileCopyrightText: 2016 David Edmundson <davidedmundson@kde.org>
+    SPDX-FileCopyrightText: 2025 Thomas Duckworth <tduck@filotimoproject.org>
+    SPDX-License-Identifier: LGPL-2.0-or-later
+
+    Based on Clock.qml from KDE's org.kde.breeze.components.
+
     Lock screen clock in the style of the Nothing "digital clock large"
     desktop widget with its "Arrow Subway" font (ArrowNS2).
 
